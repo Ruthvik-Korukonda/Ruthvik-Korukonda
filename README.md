@@ -22,7 +22,7 @@ CGPA: 8.33/10
 **Machine Learning Intern – IIT Tirupati**  
 *May 2025 – July 2025*
 
-- Worked on Machine Learning and Deep Learning concepts, including ANN, MLP, CNN, backpropagation, kernels, and optimization techniques.
+- Worked with Machine Learning and Deep Learning concepts, including ANN, MLP, CNN, backpropagation, kernels, and optimization techniques.
 - Developed a project on modeling human behavior through sequential image selection.
 - Worked with ResNet18, FastAPI, and Android integration for image classification and preference analysis.
 - Developed a Machine Learning-based calculator for mathematical expression evaluation.
@@ -31,17 +31,27 @@ CGPA: 8.33/10
 
 ## 🚀 Featured Projects
 
-### 1. Mind Match – Image Preference Backend
-**Technologies:** Python, FastAPI, PyTorch
+### 1. Mind Match – AI-Driven Sequential Image Selection
 
-- Developed a backend component for an AI-driven image preference analysis application.
-- Explored human aesthetic decision-making through sequential image selection.
-- Worked with a system architecture involving ConvNeXt feature extraction, LSTM-based sequence generation, and Siamese-style PreferenceNet.
-- Integrated backend functionality with a mobile application workflow.
+**Technologies:** Python, FastAPI, Kotlin, Android, PyTorch, ConvNeXt, LSTM, PreferenceNet
 
-[View Repository](https://github.com/Ruthvik-Korukonda/image-preference-backend)
+An AI-driven application exploring human aesthetic preferences and behavioral modeling through sequential image selection.
+
+- Developed an Android application that presents users with pairs of images and records their preferences.
+- Built a FastAPI backend to support communication between the mobile application and machine learning components.
+- Explored ConvNeXt-based image feature extraction, LSTM-based visual sequence generation, and Siamese-style PreferenceNet for preference prediction.
+- Integrated mobile frontend and backend components into a unified application workflow.
+- Explored cloud deployment and optimized model integration.
+
+**Repositories:**
+- [Android Frontend](https://github.com/Ruthvik-Korukonda/mind-match-android)
+- [FastAPI Backend](https://github.com/Ruthvik-Korukonda/image-preference-backend)
+- [Deployed Backend – Hugging Face](https://huggingface.co/spaces/firesquad/image-preference-backend)
+
+**Contributors:** Ruthvik Korukonda, Sai Ram Boddu, Bheemavarapu Bhavya, Hemanth Yedla, Charan.
 
 ### 2. ML-Based Mathematical Calculator
+
 **Technologies:** Python, Scikit-learn, PyTorch, NumPy, Pandas
 
 - Developed a calculator using independently trained Machine Learning models for mathematical operations.
@@ -49,18 +59,20 @@ CGPA: 8.33/10
 - Used Polynomial Regression, Gradient Boosting, and a PyTorch neural network.
 - Integrated expression tokenization, parsing, and model-based evaluation.
 
-[View Repository](https://github.com/Ruthvik-Korukonda/ml-calculator)
+**Repository:** [ML Calculator](https://github.com/Ruthvik-Korukonda/ml-calculator)
 
 ### 3. EEG Emotion Recognition – Feature-Family Reliability-Gated Network
+
 **Technologies:** Python, PyTorch, Machine Learning, Deep Learning
 
 - Developed a deep learning approach for fine-grained EEG emotion recognition across 27 emotion classes.
 - Explored feature-family reliability gating to improve the use of EEG feature representations.
-- Achieved 65.41% test accuracy, 65.25% balanced accuracy, and 63.10% macro F1 with the V7 model.
+- Achieved **65.41% test accuracy**, **65.25% balanced accuracy**, and **63.10% macro F1** with the V7 model.
 
-[View Repository](https://github.com/Ruthvik-Korukonda/eeg-emotion-recognition-feature-family-rgnet)
+**Repository:** [EEG Emotion Recognition](https://github.com/Ruthvik-Korukonda/eeg-emotion-recognition-feature-family-rgnet)
 
 ### 4. Smart Tracks – Automatic Railway Gate System
+
 **Technologies:** Arduino, C++, IR Sensors, Servo Motors
 
 - Collaboratively developed an automated railway gate control system.
@@ -68,14 +80,15 @@ CGPA: 8.33/10
 - Integrated servo motors, LEDs, and a buzzer for automated gate operation and alerts.
 - Implemented the control logic using Arduino and C++.
 
-[View Repository](https://github.com/Ruthvik-Korukonda/smart_tracks)
+**Repository:** [Smart Tracks](https://github.com/Ruthvik-Korukonda/smart_tracks)
 
 ### 5. Price Tracking Model
+
 **Technologies:** Python, Machine Learning
 
-- Explored a machine learning-based approach to price tracking.
+Explored a machine learning-based approach to price tracking.
 
-[View Repository](https://github.com/Ruthvik-Korukonda/price-tracking-model)
+**Repository:** [Price Tracking Model](https://github.com/Ruthvik-Korukonda/price-tracking-model)
 
 ---
 
